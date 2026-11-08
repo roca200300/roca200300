@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="328" viewBox="0 0 1200 328">
+  <title>Field notes</title>
+  <desc>A navy cover with a cream title and a field of mint wind lines.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101C2D"/>
+      <stop offset="1" stop-color="#15283A"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" x2="1" y1="0" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#7BE3CE" stop-opacity=".22"/>
+      <stop offset=".55" stop-color="#7BE3CE" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#7BE3CE" stop-opacity=".32"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1.4" fill="#92AAC0" opacity=".26"/>
+    </pattern>
+    <clipPath id="field">
+      <rect x="610" y="42" width="531" height="244" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="326" rx="22" fill="url(#paper)" stroke="#34526A" stroke-width="2"/>
+  <path d="M562 42v244" stroke="#34526A" stroke-dasharray="3 7"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace">
+    <path d="M61 58l6-6 6 6-6 6z" fill="#FFB286"/>
+    <text x="86" y="64" fill="#92AAC0" font-size="19" letter-spacing="3.5">ALEJANDRO / GITHUB</text>
+    <text x="61" y="259" fill="#7BE3CE" font-size="23" letter-spacing="1.6">WEB / SOFTWARE / DATA</text>
+  </g>
+  <text x="56" y="189" fill="#F7E8CD" font-family="Georgia, 'Times New Roman', serif" font-size="100" letter-spacing="-4">Field notes</text>
+
+  <rect x="610" y="42" width="531" height="244" rx="8" fill="#101C2D" stroke="#34526A"/>
+  <g clip-path="url(#field)">
+    <rect x="610" y="42" width="531" height="244" fill="url(#dots)"/>
+    <g fill="none" stroke="url(#flow)" stroke-width="2.2">
+      <path d="M574 218C674 139 716 160 802 112S920 41 1023 62s116-10 158-43"/>
+      <path d="M576 239C677 156 720 187 807 134s122-66 212-49 121-12 172-49"/>
+      <path d="M579 261C686 173 725 211 812 158s115-67 202-52 128-9 177-51"/>
+      <path d="M584 283C687 191 731 232 818 182s107-71 192-53 131-15 183-52"/>
+      <path d="M593 307C696 210 735 256 825 206s99-74 185-56 139-15 182-54"/>
+      <path d="M607 327C704 229 749 273 837 226s97-74 182-55 132-14 173-56"/>
+      <path d="M625 343C711 254 769 289 854 245s93-71 171-53 125-19 164-55"/>
+    </g>
+    <path d="M584 283C687 191 731 232 818 182s107-71 192-53 131-15 183-52" fill="none" stroke="#7BE3CE" stroke-width="3"/>
+    <path d="M818 182v76M818 182h-35" fill="none" stroke="#FFB286" stroke-opacity=".65" stroke-dasharray="3 5"/>
+    <circle cx="818" cy="182" r="11" fill="#132539" stroke="#FFB286" stroke-width="2"/>
+    <circle cx="818" cy="182" r="3.5" fill="#FFB286"/>
+    <g stroke="#92AAC0" stroke-width="1.5" opacity=".68">
+      <path d="M634 70v-9h9m477 9v-9h-9M634 258v9h9m477-9v9h-9" fill="none"/>
+      <path d="M1067 242v20m-10-10h20"/>
+    </g>
+  </g>
+</svg>

@@ -1,8 +1,21 @@
-<h1 align="center">Hi, I'm Alejandro Medina 👋</h1>
+![Field notes — cream lettering and mint wind lines on a navy background](assets/field-notes.svg)
 
-I'm a Computer Engineering student at Universidad Europea, with a Higher Technician qualification in Multiplatform Application Development (DAM).
+# Alejandro Medina García
 
-I enjoy building web applications and expanding my knowledge of software development. Here you'll find my personal projects, university work, and experiments as I continue learning.
+I study Computer Engineering at Universidad Europea and trained in Multiplatform Application Development (DAM). I enjoy building for the web and exploring what software can do with data.
+
+This is where I share what I build and what I learn along the way.
+
+## Projects
+
+### Aruba Digital Twin
+
+`Team project` · `Weather data` · `Time series`
+
+We're preparing weather station data to study how to forecast wind 15 minutes ahead. So far, we've cleaned and combined the readings, explored how they change over time, and planned how to evaluate the forecasts in chronological order. The code and course materials are private.
+
+<details>
+<summary>Project log</summary>
 
 <!-- aruba-milestones:start -->
 ### Featured project: Aruba Digital Twin
@@ -18,34 +31,36 @@ University team project preparing weather time series for short-term wind foreca
 Project files and course materials are kept in a private repository.
 <!-- aruba-milestones:end -->
 
-### About Me
-- 🎓 Currently studying Computer Engineering at Universidad Europea.
-- 💻 Background in web development with HTML, CSS, and JavaScript.
-- 🌱 Developing my skills in Java, Python, and full-stack development.
-- 🤖 Interested in artificial intelligence and data-driven applications.
-- 🌏 Previous experience living and working in Australia.
-- 📫 Contact me: [a.medinagarcia12@gmail.com](mailto:a.medinagarcia12@gmail.com)
+</details>
 
-### Connect with Me
-<p align="left">
-  <a href="https://www.linkedin.com/in/alejandro-medina-garc%C3%ADa-234b97240/">
-    <img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn" height="40" width="40">
-  </a>
+### Barquitos
+
+`Java` · `Swing` · `UDP`
+
+A desktop prototype inspired by Battleship, with two interactive boards built in Swing. The repository also has standalone exercises for sending and receiving messages over UDP.
+
+[Explore the repository →](https://github.com/roca200300/Barquitos)
+
+## Connect with Me
+
+<p>
+  <a href="https://www.linkedin.com/in/alejandro-medina-garc%C3%ADa-234b97240/"><img src="assets/icons/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="48" height="48"></a>
 </p>
 
-### Languages and Tools
-<p align="left">
-  <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" alt="Java" height="40" width="40">
-  <img src="https://img.icons8.com/color/48/000000/javascript.png" alt="JavaScript" height="40" width="40">
-  <img src="https://img.icons8.com/color/48/000000/css3.png" alt="CSS3" height="40" width="40">
-  <img src="https://img.icons8.com/color/48/000000/html-5.png" alt="HTML5" height="40" width="40">
-  <img src="https://img.icons8.com/color/48/000000/python.png" alt="Python" height="40" width="40">
-  <img src="https://img.icons8.com/ios-filled/50/000000/sql.png" alt="SQL" height="40" width="40">
-  <img src="https://img.icons8.com/color/48/000000/nodejs.png" alt="Node.js" height="40" width="40">
-  <img src="https://img.icons8.com/color/48/000000/react-native.png" alt="React" height="40" width="40">
+[Email](mailto:a.medinagarcia12@gmail.com)
+
+## Languages and Tools
+
+<p>
+  <img src="assets/icons/java.svg" alt="Java" title="Java" width="48" height="48">
+  <img src="assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="48" height="48">
+  <img src="assets/icons/css.svg" alt="CSS" title="CSS" width="48" height="48">
+  <img src="assets/icons/html.svg" alt="HTML" title="HTML" width="48" height="48">
+  <img src="assets/icons/python.svg" alt="Python" title="Python" width="48" height="48">
+  <img src="assets/icons/sql.svg" alt="SQL" title="SQL" width="48" height="48">
+  <img src="assets/icons/nodejs.svg" alt="Node.js" title="Node.js" width="48" height="48">
+  <img src="assets/icons/react.svg" alt="React" title="React" width="48" height="48">
+  <img src="assets/icons/git.svg" alt="Git" title="Git" width="48" height="48">
+  <img src="assets/icons/github.svg" alt="GitHub" title="GitHub" width="48" height="48">
+  <img src="assets/icons/swing.svg" alt="Java Swing" title="Java Swing" width="48" height="48">
 </p>
-
-### Get in Touch
-I'm open to internship opportunities, junior developer roles, and collaborating on software projects. Feel free to reach out!
-
-Thanks for visiting my GitHub profile!
