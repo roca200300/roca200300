@@ -33,6 +33,14 @@ Project files and course materials are kept in a private repository.
 
 </details>
 
+### OMERO-HOSPITAL
+
+`Team project` · `Python` · `Flet`
+
+A desktop app for monitoring environmental conditions and critical resources in a field hospital. I contributed to the registration screen, data models, and user administration.
+
+[Explore the repository →](https://github.com/JP-Aceves/OMERO-HOSPITAL)
+
 ### Barquitos
 
 `Java` · `Swing` · `UDP`
