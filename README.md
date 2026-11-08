@@ -4,6 +4,20 @@ I'm a Computer Engineering student at Universidad Europea, with a Higher Technic
 
 I enjoy building web applications and expanding my knowledge of software development. Here you'll find my personal projects, university work, and experiments as I continue learning.
 
+<!-- aruba-milestones:start -->
+### Featured project: Aruba Digital Twin
+
+University team project preparing weather time series for short-term wind forecasting.
+
+| Milestone | What we built |
+| --- | --- |
+| Nov 3, 2026 · Data preparation | Cleaned station readings, checked data quality, and built time-based features. |
+| Nov 3, 2026 · ETL and EDA draft | Prepared a notebook and a reproducible script to explore and transform the data. |
+| Nov 8, 2026 · ETL and EDA delivery 2.0 | Integrated datasets, documented the results, and defined a chronological evaluation plan for 15-minute wind forecasts. |
+
+Project files and course materials are kept in a private repository.
+<!-- aruba-milestones:end -->
+
 ### About Me
 - 🎓 Currently studying Computer Engineering at Universidad Europea.
 - 💻 Background in web development with HTML, CSS, and JavaScript.
