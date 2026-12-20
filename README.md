@@ -20,15 +20,16 @@ We're preparing weather station data to study how to forecast wind 15 minutes ah
 <!-- aruba-milestones:start -->
 ### Featured project: Aruba Digital Twin
 
-University team project preparing weather time series for short-term wind forecasting.
+University team project forecasting estimated wind power 15 minutes ahead from weather time series.
 
 | Milestone | What we built |
 | --- | --- |
 | Nov 3, 2026 · Data preparation | Cleaned station readings, checked data quality, and built time-based features. |
 | Nov 3, 2026 · ETL and EDA draft | Prepared a notebook and a reproducible script to explore and transform the data. |
 | Nov 8, 2026 · ETL and EDA delivery 2.0 | Integrated datasets, documented the results, and defined a chronological evaluation plan for 15-minute wind forecasts. |
+| Dec 20, 2026 · Final delivery | Compared Ridge, SARIMAX and KNN for estimated wind power; delivered saved models, a prediction CLI, a Streamlit demo and the final report. |
 
-Project files and course materials are kept in a private repository.
+Power is an estimated scenario, not measured electrical generation. Project files and course materials are kept in a private repository.
 <!-- aruba-milestones:end -->
 
 </details>
